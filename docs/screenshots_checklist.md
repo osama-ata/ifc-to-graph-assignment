@@ -1,38 +1,46 @@
+---
+canonical: https://github.com/osama-ata/ifc-to-graph-assignment/blob/main/docs/screenshots_checklist.md
+---
+
 # Screenshot Checklist for Submission
 
-Capture these screenshots and include them in your final report package:
+## Transformation Evidence
 
-## A. Transformation Evidence
+- IFC import execution in terminal:
+  - Command: .venv/Scripts/python.exe run_assignment.py
+  - Include lines showing import stats and query export summary
+  ![Command: python run_assignment.py, including lines showing import stats and query export summary](./screenshots/01.png)
 
-1. IFC import execution in terminal:
-   - Command: .venv/Scripts/python.exe run_assignment.py
-   - Include lines showing import stats and query export summary
+- Neo4j graph overview:
+  - Show Project, Element, Structure, PropertySet, Material nodes
+  ![Neo4j graph overview](./screenshots/02.png)
 
-2. Neo4j graph overview:
-   - Show Project, Element, Structure, PropertySet, Material nodes
+- Label counts query output in Neo4j Browser:
+  - MATCH (n) RETURN labels(n), count(*)
+  ![Label counts query output in Neo4j Browser](./screenshots/03.png)
 
-3. Label counts query output in Neo4j Browser:
-   - MATCH (n) RETURN labels(n), count(*)
+---
 
-## B. Query Evidence
+## Query Evidence
 
-1. Query q03 result table visible in Neo4j Browser or CSV viewer
-2. Query q04 result table visible in Neo4j Browser or CSV viewer
-3. Query q06 aggregate table visible in CSV viewer
-4. Query q07 duplicate groups visible in CSV viewer
+- Query q03 result table visible in Neo4j Browser
+  ![Query q03 result](./screenshots/Q3.png)
 
-## C. Export Evidence
+- Query q04 result table visible in Neo4j Browser
+  ![Query q04 result](./screenshots/Q4.png)
 
-1. docs/results folder in file explorer showing all CSV outputs
-2. docs/results/manifest.md opened in editor
+- Query q06 result table visible in Neo4j Browser
+  ![Query q06 result](./screenshots/Q6.png)
 
-## D. Documentation Evidence
+- Query q07 result table visible in Neo4j Browser
+  ![Query q07 result](./screenshots/Q7.png)
 
-1. docs/assignment_solution.md opened in editor
-2. docs/query_explanations.md opened in editor
-3. docs/results_interpretation.md opened in editor
+---
 
-## Optional high-value evidence
+## Screenshots With Code Snippets
 
-1. One screenshot of src/cypher_queries folder showing q01..q08 files
-2. One screenshot of run_assignment.py main workflow block
+- Snippet from run_assignment.py showing configuration and imports
+  ![python configuration and imports](./screenshots/code_01.svg)
+
+- pyproject.toml file
+  ![pyproject.toml file](./screenshots/code_02.svg)

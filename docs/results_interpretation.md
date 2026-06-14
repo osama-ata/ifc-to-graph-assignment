@@ -1,3 +1,7 @@
+---
+canonical: https://github.com/osama-ata/ifc-to-graph-assignment/blob/main/docs/results_interpretation.md
+---
+
 # Results Interpretation
 
 Source files:

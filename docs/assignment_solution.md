@@ -1,3 +1,7 @@
+---
+canonical: https://github.com/osama-ata/ifc-to-graph-assignment/blob/main/docs/assignment_solution.md
+---
+
 # IFC to Graph Assignment Solution
 
 ## 1. Objective

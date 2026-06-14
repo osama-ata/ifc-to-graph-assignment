@@ -1,3 +1,7 @@
+---
+canonical: https://github.com/osama-ata/ifc-to-graph-assignment/blob/main/docs/query_explanations.md
+---
+
 # Query Explanations for Data Quality Analysis
 
 For each assignment question, this file documents:

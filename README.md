@@ -1,3 +1,7 @@
+---
+canonical: https://github.com/osama-ata/ifc-to-graph-assignment/blob/main/README.md
+---
+
 
 # IFC to Neo4j Assignment App
 

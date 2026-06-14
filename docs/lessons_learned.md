@@ -1,3 +1,7 @@
+---
+canonical: https://github.com/osama-ata/ifc-to-graph-assignment/blob/main/docs/lessons_learned.md
+---
+
 # Cypher Syntax
 
 42N81: Syntax error or access rule violation - missing request parameter

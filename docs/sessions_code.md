@@ -1,3 +1,7 @@
+---
+canonical: https://github.com/osama-ata/ifc-to-graph-assignment/blob/main/docs/sessions_code.md
+---
+
 # Code Used in Live Sessions
 
 Here is all the functional programming code snippets, database queries, and terminal commands extracted from the slides, organized by the session they appear in:

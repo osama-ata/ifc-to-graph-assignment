@@ -1,3 +1,7 @@
+---
+canonical: https://github.com/osama-ata/ifc-to-graph-assignment/blob/main/docs/results/manifest.md
+---
+
 # Assignment Query Execution Manifest
 
 Generated at: 2026-06-14T13:30:01

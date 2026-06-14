@@ -1,3 +1,7 @@
+---
+canonical: https://github.com/osama-ata/ifc-to-graph-assignment/blob/main/docs/assignment.md
+---
+
 # Assignment Description
 
 Students will transform an IFC model into a structured data representation and use it to analyse the quality of the information contained in the model.
